@@ -493,7 +493,7 @@
     });
 
     // 5-second auto redirect; timeout par koi event fire nahi hota.
-    let secondsLeft = 5;
+    let secondsLeft = 50;
     const redirectTimer = window.setInterval(function () {
       secondsLeft -= 1;
       countdown.textContent = String(Math.max(secondsLeft, 0));
